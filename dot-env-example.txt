@@ -1,0 +1,11 @@
+# Required
+ANTHROPIC_API_KEY=
+TAVILY_API_KEY=
+
+# Required in production: comma-separated keys your clients send as "Authorization: Bearer <key>"
+API_KEYS=change-me-to-a-long-random-string
+
+# Optional
+ANTHROPIC_MODEL=claude-sonnet-5-5
+PAGESPEED_API_KEY=
+JINA_API_KEY=
